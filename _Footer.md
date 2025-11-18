@@ -1,0 +1,1 @@
+_nas suas primeiras versões não espere organização nesse guia, o intuito inicial é juntar o máximo de informações, somente nas verões futuras vou começar a organizar_
