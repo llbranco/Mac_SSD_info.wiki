@@ -14,6 +14,6 @@ Guia compreensivo e dinâmico para entender qual adaptador e SSD pode ser usado 
 
 ***
 
+![gerações de ssd mac](https://github.com/llbranco/Mac_SSD_info/blob/main/images/apple_ssd_showcase1.png?raw=true)
 
-
-
+![conectores](https://github.com/llbranco/Mac_SSD_info/blob/main/images/apple_ssd_showcase2.png?raw=true)
