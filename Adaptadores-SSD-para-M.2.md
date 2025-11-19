@@ -32,6 +32,9 @@ tabela template (WiP para a tabela maior)
 | link adaptador | Data Recovery kit (SATA/USB Adapter)M.2 NGFF Adapter | Data Recovery kit (SATA/USB Adapter)M.2 NGFF Adapter iMac & Macbook PromSATA Adapter A1425-OnlyM.2 NGFF Adapter Air-Only! | Data Recovery kit (USB Adapter)Cheaper Desktop PCIE CardM.2 NVME AdapterWARNING:for iMac please put capton tape on back side of m.2 connector | Known working adapter: NFHKM.2 NVME 2240 Adapter | |
 | SSD Compativel | Any brand M.2 SATA 2232..2280 SSD B-Key | A1425 fits only m.2 2260 SSD or mSATA | m.2 NVME 2280 <br> 2013/2014 devices need Bios update for nvme support (simply install High Sierra on original drive) once.<br>Samsung Firmware update might be necessary <br> Fix kernel panic on wake issue: <br> ```sudo pmset -a hibernatemode 0 standby 0 autopoweroff 0``` <br> Kernel panic on wake should be fixed with the firmware update of Big Sur | Known working SSD: Sabrent Rocket 22402240 SSDs are difficult to obtain but some use 2280 which work very well but protrude from the adapter and are taped to the side | Piernov: Note that the SSD_BOOT_L/SSD_PWR_EN_L circuit is different between 820-00875 (2016) and 820-00840 (2017). Only the schematics for 820-00875 is available, in this one U8640/R8645 are populated while R8641/R8642 are not. On the 820-00840 it's the opposite. to make 2017 SSD work on 2016 board, simply remove stuffed components and add NOSTUFF + R8620 <img src="https://github.com/user-attachments/assets/b001c19a-60b9-4ff0-827f-856fa209d1d4"/> |
 
+<img width="1023" height="698" alt="image" src="https://github.com/user-attachments/assets/5c4eab58-9062-44a2-b652-72faf8f84831" />
+
+
 
 ***
 misc:
